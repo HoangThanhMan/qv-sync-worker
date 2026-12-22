@@ -20,7 +20,7 @@ Tick a box only after running its check.
 
 ## Assistant and vector store (20 points)
 
-- [ ] **F5: System prompt.** The prompt in the repo matches the PDF text, and the same text is used in the platform UI.
+- [x] **F5: System prompt.** The prompt in the repo matches the PDF text, and the same text is used in the platform UI.
 - [x] **F6: API upload.** Starting from an empty store, the script alone uploads every file, and all of them finish indexing with no failures.
 - [x] **F7: Embedding log.** The log shows the number of files and chunks, and says whether the chunk count is estimated.
 - [x] **F8: Sanity check.** "How do I add a YouTube video?" asked in the platform UI returns an answer that:
@@ -44,9 +44,9 @@ Tick a box only after running its check.
 
 ## Code and README (10 points)
 
-- [ ] **N2: Secrets.** `.env.sample` exists, `.env` is ignored, and no key appears in the git history.
+- [x] **N2: Secrets.** `.env.sample` exists, `.env` is ignored, and no key appears in the git history.
 - [x] **N3: Repo name.** "optisigns" is not in the repo name or description.
-- [ ] **N4: Commits.** Each commit does one thing and has a clear one-line message.
+- [x] **N4: Commits.** Each commit does one thing and has a clear one-line message.
 - [x] **N5: README.** It fits on one page, covers setup, local run, log link, screenshot and chunking strategy, and its steps work from a fresh clone.
 - [ ] **N6: Scope.** Anything cut is listed in the submission.
 
