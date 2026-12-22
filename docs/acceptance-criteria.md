@@ -36,10 +36,10 @@ Tick a box only after running its check.
   - [x] Changing one article gives `updated=1`, and the store holds only its new version.
   - [x] A new `updated_at` with unchanged content counts as skipped.
 - [x] **F10: Counts.** The log shows added, updated and skipped, and on a successful run they add up to the articles scraped.
-- [ ] **F11: Schedule.**
-  - [ ] A once-per-day schedule is active on the chosen host.
-  - [ ] At least one cloud run has succeeded.
-  - [ ] The log or artefact link works for someone outside the project.
+- [x] **F11: Schedule.**
+  - [x] A once-per-day schedule is active on the chosen host.
+  - [x] At least one cloud run has succeeded.
+  - [x] The log or artefact link works for someone outside the project.
 - [x] **N1: Docker.** With `API_KEY` as the only variable, `docker run -e API_KEY=... main.py` runs once and exits 0. A failed scrape or upload exits non-zero.
 
 ## Code and README (10 points)
