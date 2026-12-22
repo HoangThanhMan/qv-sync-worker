@@ -39,6 +39,8 @@ jobs:
             tail -n 50 run.log
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+          # GitHub hides logs and summaries from signed-out visitors, but shows annotations.
+          echo "::notice title=Sync result::$(tail -n 1 run.log)"
 
       - name: Keep the log
         if: always() && hashFiles('run.log') != ''
