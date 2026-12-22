@@ -2,10 +2,7 @@
 
 A daily job that scrapes a public help center, converts every article to clean Markdown, and uploads
 only what changed to a Gemini File Search store. An assistant answers from those articles and cites their URLs.
-
-```text
-Zendesk API -> HTML to Markdown -> <slug>.md -> hash -> compare with store -> upload delta -> log counts
-```
+More detail: [requirements](docs/requirements.md), [architecture](docs/architecture.md), [plan](docs/implementation-plan.md).
 
 ## Setup
 
@@ -58,6 +55,4 @@ before the old one is deleted, and articles are removed only after a complete sc
 "How do I add a YouTube video?" is asked in a small app made in AI Studio's Build mode, using
 [the system prompt](prompts/system_prompt.txt). The AI Studio Playground has no File Search tool.
 
-_Screenshot: to be added._
-
-More detail: [requirements](docs/requirements.md), [architecture](docs/architecture.md), [plan](docs/implementation-plan.md).
+<a href="docs/screenshot.png"><img src="docs/screenshot.png" width="275" alt="The assistant answers with five bullet points and an Article URL line"></a>
