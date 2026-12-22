@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Generated Markdown
+output/
+
+# Test brief: keep out of the public repo
+*.pdf
