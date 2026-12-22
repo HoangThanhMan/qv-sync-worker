@@ -1,0 +1,6 @@
+# Send only what the image needs, so that .env can never end up in a layer.
+*
+!main.py
+!requirements.txt
+!src
+**/__pycache__
