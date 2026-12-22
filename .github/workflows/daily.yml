@@ -1,0 +1,48 @@
+name: Daily sync
+
+on:
+  schedule:
+    - cron: "17 20 * * *" # UTC; off the hour, when scheduled runs are less likely to be delayed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Two runs at once could upload the same article twice.
+concurrency:
+  group: daily-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash # turns on pipefail, so a failed sync is not hidden by tee
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the image
+        run: docker build -t main.py .
+
+      - name: Sync
+        env:
+          API_KEY: ${{ secrets.API_KEY }}
+        run: docker run --rm -e API_KEY main.py 2>&1 | tee run.log
+
+      - name: Publish the run summary
+        if: always() && hashFiles('run.log') != ''
+        run: |
+          {
+            echo '```text'
+            tail -n 50 run.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the log
+        if: always() && hashFiles('run.log') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: run-log
+          path: run.log
