@@ -23,11 +23,11 @@ Tick a box only after running its check.
 - [ ] **F5: System prompt.** The prompt in the repo matches the PDF text, and the same text is used in the platform UI.
 - [x] **F6: API upload.** Starting from an empty store, the script alone uploads every file, and all of them finish indexing with no failures.
 - [x] **F7: Embedding log.** The log shows the number of files and chunks, and says whether the chunk count is estimated.
-- [ ] **F8: Sanity check.** "How do I add a YouTube video?" asked in the platform UI returns an answer that:
-  - [ ] matches the steps in the source article
-  - [ ] has at most 5 bullet points
-  - [ ] has 1 to 3 `Article URL:` lines, and each URL opens the right article
-  - [ ] is captured in a readable screenshot
+- [x] **F8: Sanity check.** "How do I add a YouTube video?" asked in the platform UI returns an answer that:
+  - [x] matches the steps in the source article
+  - [x] has at most 5 bullet points
+  - [x] has 1 to 3 `Article URL:` lines, and each URL opens the right article
+  - [x] is captured in a readable screenshot
 
 ## Daily job (15 points)
 
@@ -45,9 +45,9 @@ Tick a box only after running its check.
 ## Code and README (10 points)
 
 - [ ] **N2: Secrets.** `.env.sample` exists, `.env` is ignored, and no key appears in the git history.
-- [ ] **N3: Repo name.** "optisigns" is not in the repo name or description.
+- [x] **N3: Repo name.** "optisigns" is not in the repo name or description.
 - [ ] **N4: Commits.** Each commit does one thing and has a clear one-line message.
-- [ ] **N5: README.** It fits on one page, covers setup, local run, log link, screenshot and chunking strategy, and its steps work from a fresh clone.
+- [x] **N5: README.** It fits on one page, covers setup, local run, log link, screenshot and chunking strategy, and its steps work from a fresh clone.
 - [ ] **N6: Scope.** Anything cut is listed in the submission.
 
 ## Bonus tests (+5 points)
